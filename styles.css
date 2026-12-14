@@ -388,6 +388,23 @@ nav {
     margin-top: 12px;
 }
 
+/* Per-role dates, only shown when the job is expanded */
+.role-date {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    font-family: monospace;
+    font-size: 0.85rem;
+    color: #888;
+    transition: max-height 0.4s ease, opacity 0.3s ease, margin-top 0.4s ease;
+}
+
+.job.active .role-date {
+    max-height: 30px;
+    opacity: 1;
+    margin-top: 4px;
+}
+
 .job.active .job-dot {
     background: #111;
     border-color: #111;
